@@ -56,7 +56,7 @@ async function deriveRaw(pw){const base=await crypto.subtle.importKey('raw',new 
   return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',salt:b64(P.salt),iterations:P.iter,hash:'SHA-256'},base,256));}
 async function openWith(raw){const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
   const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(P.iv)},k,b64(P.ct));return new TextDecoder().decode(pt);}
-function show(html){document.open();document.write(html);document.close();}
+async function show(html){if(document.readyState!=='complete')await new Promise(r=>addEventListener('load',r,{once:true}));const d=new DOMParser().parseFromString(html,'text/html'),root=document.documentElement;for(const a of [...root.attributes])root.removeAttribute(a.name);for(const a of [...d.documentElement.attributes])root.setAttribute(a.name,a.value);root.replaceChildren(document.adoptNode(d.head),document.adoptNode(d.body));for(const old of [...document.querySelectorAll('script')]){const s=document.createElement('script');for(const a of [...old.attributes])s.setAttribute(a.name,a.value);s.textContent=old.textContent;const wait=s.src&&!s.async&&!s.defer&&s.type!=='module'?new Promise(r=>{s.onload=s.onerror=r}):null;old.replaceWith(s);if(wait)await wait;}document.dispatchEvent(new Event('DOMContentLoaded',{bubbles:true}));window.dispatchEvent(new Event('load'));}
 const enc=a=>btoa(String.fromCharCode(...a));
 function stored(){try{return sessionStorage.getItem(KEY)||localStorage.getItem(KEY)}catch(e){return null}}
 function forget(){try{sessionStorage.removeItem(KEY);localStorage.removeItem(KEY)}catch(e){}}
