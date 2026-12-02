@@ -23,6 +23,7 @@ Drawings, sticky notes and edited speaker notes are saved in your own browser on
 | `topic-b-qualitative-methods-analysis.html` | Topic B: Qualitative Methods & Analysis. Characteristics of qualitative research, interviews vs focus groups, trustworthiness criteria, seven analysis options, thematic analysis (6 steps) and content analysis, with worked answers to Q8–Q13 |
 | `cheat-sheet.html` | Printable 4-page A4 exam cheat sheet: key points for all three topics, mnemonics, must-know numbers, and a one-line answer plan for each of the 20 practice questions |
 | `mock-exam.html` | Full mock exam: 4 questions × 25%, 2 hours, closed book, with exam timer, mark guides, workings and model answers |
+| `mock-2.html` | Mock 2 (Exam Practice Workshop): 4 questions × 25 marks, 60 minutes, covering literature review, quantitative, qualitative and ethics, with a practice clock, worked answers, what each part tests, and marker's tips |
 | `topic-c-quantitative-methods-analysis.html` | Topic C: Quantitative Methods & Analysis. Choosing quantitative, questionnaire/Likert design, basic statistics, t-test, ANOVA, correlation, regression, PCA and factor analysis, with worked answers to Q6 and Q14–Q20 |
 
 Each revision page has a "Cover definitions" self-test mode, show/hide model answers, flashcards, a one-page memory sheet and print-to-PDF.
